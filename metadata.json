@@ -1,0 +1,6 @@
+{
+  "name": "HemoEdge Monitor",
+  "description": "Blood pressure monitor and logistic regression edge model to predict hypotension within 5 minutes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
